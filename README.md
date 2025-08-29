@@ -6,8 +6,6 @@ Aspiring Software Engineer | Web Developer | Designer
 
 ’m a Computer Science student passionate about building projects that combine creativity, design, and technology. My journey started with web development, and over time I’ve expanded into exploring AI, automation, and emotional design in tech. I enjoy experimenting with new frameworks, turning abstract ideas into real-world applications, and creating user experiences that stand out.
 
-🌍
-
 * ✉️  You can contact me at [ardrarai2005@gmail.com](mailto:ardrarai2005@gmail.com)
 * 🚀  I'm currently working on [Eclat — a one-minute mood board](http://https://ardrarai.github.io/eclat-mood-board/)
 * 🧠  I'm currently learning Full-stack development, AI integration, and advanced JavaScript frameworks.
